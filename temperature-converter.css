@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(2, 0, 34);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+a {
+  margin-top: 30px;
+  color: white;
+  text-decoration: none;
+  padding: 20px;
+  background-color: rgb(26, 0, 68);
+  border-radius: 10px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 350px;
+  width: 500px;
+  background-color: rgb(26, 0, 68);
+  border-radius: 20px;
+}
+
+.select-container {
+  display: flex;
+  flex-direction: row;
+  width: 400px;
+  align-items: center;
+  justify-content: center;
+}
+
+button,
+input,
+select {
+  font-size: 20px;
+  color: white;
+  background-color: rgb(76, 40, 134);
+  padding: 10px;
+  margin: 0px 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+button,
+input {
+  margin: 0px 3px;
+}
+
+button:hover {
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 300px;
+  height: 50px;
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.116);
+  font-size: 25px;
+}
+

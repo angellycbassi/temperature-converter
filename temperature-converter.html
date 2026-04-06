@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Converter/Temperature</title>
+  <link rel="stylesheet" href="temperature-converter.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Temperature Converter</h1>
+
+    <div class="select-container">
+      <label for="temperature"></label>
+      <select name="temperature-in" id="temperature-in" class="js-from">
+        <option value="celsius">Celsius</option>
+        <option value="fahrenheit">Fahrenheit</option>
+        <option value="kelvin">Kelvin</option>
+      </select>
+      <p>to</p>
+      <select name="temperature-out" id="temperature-out" class="js-to">
+        <option value="celsius">Celsius</option>
+        <option value="fahrenheit">Fahrenheit</option>
+        <option value="kelvin">Kelvin</option>
+      </select>
+    </div>
+
+    <div>
+      <input class="js-input" placeholder="Quantity">
+      <button class="js-convert">Convert</button>
+    </div>
+
+    <p class="js-display display"></p>
+  </div>
+
+  <a href="home-page.html">&lt; Back</a>
+
+  <script src="temperature-converter.js"></script>
+</body>
+</html>
