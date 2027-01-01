@@ -33,6 +33,10 @@ function convert() {
 }
 
 function convertTemperature(value, from, to) {
+  if (from === 'kelvin' && value < 0) {
+    return 'Invalid temperature';
+  }
+
   if (to === from) {
     if (to === 'celsius') return `${value}°C > ${formatResult(value)}°C`;
     if (to === 'fahrenheit') return `${value}°F > ${formatResult(value)}°F`;
